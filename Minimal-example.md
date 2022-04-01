@@ -4,6 +4,6 @@ This task is interesting because unlike ordinary dictionaries, ontologies of dif
 
 For example, on the image below we can see a scheme of an ontology for Chukchi language:
 
-![ontology scheme for Chukchi](https://postimg.cc/CRTBy10t)
+![ontology scheme for Chukchi](https://photos.app.goo.gl/JoU3CVqabaoHdH1s5)
 
 Here you can see that each word, in other words each lexical entry, has word sense in both Chukchi and Russian. Therefore, if some other language ontology (in our case Andi) will have word sense in Russian too, it will give us an oppotunity to translate between Chukchi and Andi without having this dictionary.
